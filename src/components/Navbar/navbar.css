@@ -1,0 +1,35 @@
+.logo-style{
+    height: 95px;
+    width: 100px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+.ol-style{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-weight: bold;
+    
+    font-size:28px;
+}
+.main-container{
+    display: flex;
+    justify-content: space-between;
+    
+    background-color:darkmagenta;
+    height: 100px;
+   
+    box-shadow: 10px 5px 5px gray;
+}
+.button{
+    text-align: center;
+    border-radius: 10px;
+    height: 5px;
+    width: 8px;
+    font-size: 25px;
+    margin-right: 30px;
+}
+.button:hover{
+    box-shadow: 5px 5px 10px black;
+    background-color:aqua;
+}

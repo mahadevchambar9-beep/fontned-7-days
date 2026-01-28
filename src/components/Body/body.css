@@ -1,0 +1,22 @@
+.body{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+.box1{
+    height: 300px;
+    width: 200px;
+    border: 1px solid rgb(0, 0, 0);
+    background-color: rgb(243, 100, 5);
+}
+
+.box1 img{
+    width: 200px;
+    height: 180px;
+}
+
+.box1 .info{
+    padding-left: 10px;
+}
